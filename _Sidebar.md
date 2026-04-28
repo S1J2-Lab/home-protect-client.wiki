@@ -1,5 +1,5 @@
 ## 🧑‍🤝‍🧑 팀 문화
-- [[팀 및 팀원 소개]]
+- <a href="https://github.com/S1J2-Lab/home-protect-client/wiki"> 팀 및 팀원 소개</a>
 - [[그라운드 룰]]
 - [[Git 컨벤션]]
 - [[코드 컨벤션]]
