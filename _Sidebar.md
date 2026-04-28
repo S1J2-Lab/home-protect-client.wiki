@@ -41,7 +41,7 @@
 <details>
   <summary>📌 트러블슈팅</summary>
     <ul>
-      <li></li>
+      <li>[[Yarn Berry PnP 환경에서 `.yarn sdks` 관리 문제]]</li>
     </ul>
 </details>
 
