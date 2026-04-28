@@ -1,3 +1,5 @@
+> 커밋 / 브랜치 / PR / Issue 관련 규칙
+
 ## Commit 컨벤션
 
 ```bash
