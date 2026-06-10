@@ -62,11 +62,3 @@ HomeProtect의 핵심 흐름은 두 단계로 나뉜다.
 ### 결정: SSE (EventSource)
 
 4개 분석의 완료 이벤트를 서버가 순서대로 내려보내는 단방향 스트리밍에 가장 자연스러운 선택이었다. 백엔드가 이미 Spring WebFlux 기반이라 구현 비용도 낮았다.
-
----
-
-## 참고
-
-- [Axios 공식 문서](https://axios-http.com/docs/intro)
-- [MDN — EventSource (SSE)](https://developer.mozilla.org/en-US/docs/Web/API/EventSource)
-- [Spring WebFlux — SSE](https://docs.spring.io/spring-framework/docs/current/reference/html/web-reactive.html#webflux-codecs-serversentevents)
