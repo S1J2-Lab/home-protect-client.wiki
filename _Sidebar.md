@@ -18,9 +18,20 @@
 <details>
   <summary>📌 기술 스택 선정 이유</summary>
     <details>
+      <summary>공통</summary>
+        <ul>
+          <li>[[배포 인프라(AWS) 선택 근거]]</li>
+          <li>[[CI CD(GitHub Actions) 선택 근거]]</li>
+        </ul>
+    </details>
+    <details>
       <summary>FE</summary>
         <ul>
-          <li></li>
+          <li>[[프레임워크(React) 선택 근거]]</li>
+          <li>[[스타일링(Emotion) 선택 근거]]</li>
+          <li>[[HTTP 통신 및 실시간 수신(Axios, SSE) 선택 근거]]</li>
+          <li>[[상태 관리(useState, sessionStorage) 선택 근거]]</li>
+          <li>[[패키지 매니저(Yarn Berry) 선택 근거]]</li>
         </ul>
     </details>
     <details>
@@ -34,7 +45,7 @@
 <details>
   <summary>📌 기능 구현</summary>
     <ul>
-      <li></li>
+      <li>[[입력 중 이탈 처리]]</li>
     </ul>
 </details>
 
