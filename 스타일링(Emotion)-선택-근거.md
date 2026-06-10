@@ -72,10 +72,3 @@ const RiskCard = styled.div<{ level: 'high' | 'medium' | 'low' }>`
 
 실제로 분석 결과 카드, 위험도 태그, 분석 단계 상태 배지 대부분이 Props 기반 동적 스타일로 구현됐다.
 
----
-
-## 참고
-
-- [Emotion 공식 문서](https://emotion.sh/docs/introduction)
-- [Emotion ThemeProvider](https://emotion.sh/docs/theming)
-- [styled-components maintenance mode 공식 공지](https://github.com/orgs/styled-components/discussions/5657)
