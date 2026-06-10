@@ -16,15 +16,15 @@
 ## 🛠 기술 아카이브
 
 <details>
-  <summary>📌 ADR</summary>
+  <summary>📌 기술 스택 선정 이유</summary>
     <details>
-      <summary>기술 선택</summary>
+      <summary>FE</summary>
         <ul>
           <li></li>
         </ul>
     </details>
     <details>
-      <summary>기능 설계</summary>
+      <summary>BE</summary>
         <ul>
           <li></li>
         </ul>
