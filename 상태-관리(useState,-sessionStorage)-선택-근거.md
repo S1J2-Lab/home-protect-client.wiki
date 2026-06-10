@@ -50,9 +50,3 @@ HomeProtect는 사용자가 주소·계약 정보·임대차 서류를 입력하
 
 전역 상태가 실제로 필요한 범위가 없었고, 전역 스토어를 쓰면 오히려 개인정보가 불필요하게 메모리에 남는 문제가 생겼다. sessionStorage를 활용하면 페이지 간 데이터 공유와 탭 종료 시 자동 삭제를 동시에 해결할 수 있었다.
 
----
-
-## 참고
-
-- [React useState 공식 문서](https://react.dev/reference/react/useState)
-- [MDN — sessionStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/sessionStorage)
