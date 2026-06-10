@@ -69,7 +69,6 @@ Vercel은 Organization 레포지토리 무료 대상이 아니었고, 프론트�
 | ECR | Docker 이미지 레지스트리 (커밋 SHA + latest 태그) |
 | ECS (EC2 모드) | Spring Boot 컨테이너 오케스트레이션, 롤링 배포 |
 | EC2 | ECS 태스크 실행 호스트 (메모리 768MB 할당) |
-| CloudWatch | 백엔드 컨테이너 로그 수집·모니터링 |
 
 ---
 
