@@ -78,9 +78,3 @@
 > Yarn Berry는 `.yarn/cache`를 git에 커밋해두면 `yarn install` 없이 바로 실행할 수 있는 Zero-Install 기능을 제공한다.
 > 그러나 우리 팀은 macOS·Windows·Linux를 섞어 쓰고 있었다. `esbuild`나 `@rollup/rollup-*` 같은 패키지는 OS마다 다른 네이티브 바이너리를 사용하기 때문에, 한 OS에서 커밋한 캐시를 다른 OS에서 쓰면 오류가 난다. 이를 해결하려면 `.yarnrc.yml`에 지원할 OS 목록을 일일이 적어줘야 하는데, 공모전 일정상 이 설정을 관리할 여유가 없었다. 결국 Zero-Install은 쓰지 않고, CI와 로컬 모두 `yarn install`을 매번 실행하는 방식으로 유지했다.
 
----
-
-## 참고
-
-- [Yarn Berry 공식 문서](https://yarnpkg.com)
-- [Yarn PnP 소개](https://yarnpkg.com/features/pnp)
