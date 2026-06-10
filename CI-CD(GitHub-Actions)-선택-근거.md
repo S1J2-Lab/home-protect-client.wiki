@@ -67,11 +67,3 @@ main 머지
 | FE PR CI | PR 생성 | ESLint + Prettier + TypeScript 빌드 검사, 실패 시 머지 차단 |
 | FE Deploy | main 머지 | `yarn build` → S3 업로드 → CloudFront 캐시 무효화 |
 | BE Deploy | main 머지 | Docker 빌드 → ECR 푸시 → ECS Task Definition 업데이트 → 롤링 배포 |
-
----
-
-## 참고
-
-- [GitHub Actions 공식 문서](https://docs.github.com/en/actions)
-- [aws-actions/configure-aws-credentials](https://github.com/aws-actions/configure-aws-credentials)
-- [aws-actions/amazon-ecs-deploy-task-definition](https://github.com/aws-actions/amazon-ecs-deploy-task-definition)
