@@ -53,6 +53,7 @@
   <summary>📌 트러블슈팅</summary>
     <ul>
       <li>[[Yarn Berry PnP 환경에서 `.yarn sdks` 관리 문제]]</li>
+      <li>[[sessionId 전달 방식 불일치]]</li>
     </ul>
 </details>
 
